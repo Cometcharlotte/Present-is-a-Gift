@@ -1,0 +1,7 @@
+﻿turn,action,policy,state_before,state_after,hunger,energy,mood,reason
+1,feed,priority,idle,eating,12,61,63,用户指令[喂食]→进食。
+2,play,priority,eating,playing,24,45,77,上一回合[进食]结束→空闲；用户指令[玩耍]→玩耍。
+3,rest,priority,playing,sleeping,28,69,78,上一回合[玩耍]结束→空闲；用户指令[休息]→睡眠。
+4,auto,priority,sleeping,idle,30,68,77,上一回合[睡眠]结束→空闲；未触发需求（饥饿<70、精力>30、情绪>35）；按优先级 → 空闲。
+5,rest,priority,idle,sleeping,34,92,78,用户指令[休息]→睡眠。
+6,auto,priority,sleeping,idle,36,91,77,上一回合[睡眠]结束→空闲；未触发需求（饥饿<70、精力>30、情绪>35）；按优先级 → 空闲。
